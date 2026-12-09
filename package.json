@@ -1,0 +1,28 @@
+{
+  "name": "cleanui",
+  "version": "1.0.0",
+  "description": "A local-first attendance calculator for students",
+  "main": "server.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/karthikbingi9/CleanUI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/karthikbingi9/CleanUI/issues"
+  },
+  "homepage": "https://github.com/karthikbingi9/CleanUI#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
